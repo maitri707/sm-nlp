@@ -24,4 +24,4 @@ Thumbs.db
 .env
 
 # Data files (ignore the contents of the data directory)
-/data/*
+# /data/*
